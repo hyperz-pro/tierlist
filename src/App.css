@@ -1,0 +1,33 @@
+.app {
+    font-family: sans-serif;
+    padding: 2rem;
+    text-align: center;
+}
+
+.add-player {
+    margin-bottom: 1rem;
+}
+
+    .add-player input {
+        padding: 0.5rem;
+        margin-right: 0.5rem;
+    }
+
+.tier-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.tier {
+    background: linear-gradient(to right, #facc15, #3b82f6);
+    border-radius: 8px;
+    padding: 1rem;
+    width: 300px;
+}
+
+    .tier h2 {
+        margin-bottom: 0.5rem;
+        color: white;
+    }
